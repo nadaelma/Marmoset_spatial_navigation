@@ -1,7 +1,7 @@
 {
   "title": "Analysis code for: Experience-dependent emergence of multi-scale spatial organization during foraging in freely moving marmosets",
   "description": "Analysis code accompanying El Mahmoudi et al. (2026), iScience. Raw behavioral data are archived separately at Mendeley Data (doi:10.17632/769d7jwchw.1).",
-  "license": "mit",
+  "license": "MIT",
   "upload_type": "software",
   "creators": [
     {
@@ -41,6 +41,5 @@
     "common marmoset",
     "Callithrix jacchus",
     "naturalistic behavior",
-    "successor representation"
   ]
 }
