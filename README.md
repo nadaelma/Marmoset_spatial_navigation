@@ -10,6 +10,10 @@ Analysis code accompanying:
 
 Ernst Strüngmann Institute (ESI) of the Max Planck Society, Frankfurt am Main, Germany.
 
+> **Note:** analysis notebooks will be added to this repository before the
+> article's publication date. The DOI above always resolves to the most
+> recent version.
+
 ## Overview
 
 Analysis code characterizing how spatial organization emerges with repeated foraging
