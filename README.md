@@ -1,4 +1,4 @@
-Multi-scale spatial organization in freely moving marmosets
+## Multi-scale spatial organization in freely moving marmosets
 
 Analysis code for:
 
