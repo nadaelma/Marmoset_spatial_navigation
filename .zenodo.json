@@ -1,0 +1,46 @@
+{
+  "title": "Analysis code for: Experience-dependent emergence of multi-scale spatial organization during foraging in freely moving marmosets",
+  "description": "Analysis code accompanying El Mahmoudi et al. (2026), iScience. Raw behavioral data are archived separately at Mendeley Data (doi:10.17632/769d7jwchw.1).",
+  "license": "MIT",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "El Mahmoudi, Nada",
+      "affiliation": "Ernst Strüngmann Institute (ESI) of the Max Planck Society, Frankfurt am Main, Germany",
+      "orcid": "0000-0001-5038-5189"
+    },
+    {
+      "name": "Lanzarini, Francesca",
+      "affiliation": "Ernst Strüngmann Institute (ESI) of the Max Planck Society, Frankfurt am Main, Germany",
+      "orcid": "0009-0008-1906-4481"
+    },
+    {
+      "name": "Ziaie Nezhad, Farzad",
+      "affiliation": "Ernst Strüngmann Institute (ESI) of the Max Planck Society, Frankfurt am Main, Germany"
+    },
+    {
+      "name": "Surendran, Deepak",
+      "affiliation": "Ernst Strüngmann Institute (ESI) of the Max Planck Society, Frankfurt am Main, Germany"
+    },
+    {
+      "name": "Laurens, Jean",
+      "affiliation": "Ernst Strüngmann Institute (ESI) of the Max Planck Society, Frankfurt am Main, Germany",
+      "orcid": "0000-0002-9101-2802"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17632/769d7jwchw.1",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "spatial navigation",
+    "foraging",
+    "common marmoset",
+    "Callithrix jacchus",
+    "naturalistic behavior",
+    "successor representation"
+  ]
+}
